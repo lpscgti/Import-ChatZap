@@ -1,0 +1,13 @@
+# Licença de utilização gratuita — Import-ChatZap
+Versão 1.7 | Copyright © 2026 Lindembergue Pereira. Direitos reservados.
+
+**Titular indicado do projeto:** Lindembergue Pereira, LP - Suporte, Consultoria e Gestão de TI, Bom Jesus da Lapa – BA, Brasil. Site: https://lpsuporteegti.com.br.
+
+1. É concedida autorização gratuita, não exclusiva e sem prazo determinado para baixar a distribuição oficial, executar o programa e produzir relatórios para fins pessoais, profissionais, comerciais ou institucionais lícitos. É permitido fazer cópias de segurança e instalar ou extrair em equipamentos próprios ou autorizados. Não há licença de código aberto para os componentes próprios.
+2. A utilização é gratuita, inclusive em serviços profissionais remunerados. Não há obrigação de doação. Não é permitido vender a licença da aplicação como produto próprio, remover ou falsear créditos, apresentar-se como autor da ferramenta, ou redistribuir/publicar cópias modificadas ou não oficiais dos componentes próprios sem autorização expressa do titular, ressalvadas as permissões legais obrigatórias e as regras da plataforma aplicáveis aos materiais nela publicados. Divulgue preferencialmente o link oficial, em vez de hospedar cópias.
+3. Os arquivos e dados importados permanecem sob responsabilidade dos respectivos titulares e operadores. Esta licença não concede ao desenvolvedor direito sobre conversas, anexos, transcrições ou relatórios do usuário. O operador deve assegurar a autorização e a base jurídica necessárias para acessar, tratar, armazenar e compartilhar tais dados.
+4. O software é oferecido no estado em que se encontra, sem garantia de precisão das transcrições, compatibilidade universal, disponibilidade de downloads de terceiros ou validade probatória. Não substitui aquisição forense, cadeia de custódia formal, revisão humana, laudo ou avaliação profissional. Não se excluem direitos e responsabilidades que não possam ser afastados pela legislação aplicável.
+5. Os direitos sobre componentes de terceiros, marcas e modelos não integram esta licença. Aplicam-se as respectivas licenças; nenhuma cláusula aqui restringe as permissões que tais licenças concedem. Consulte THIRD-PARTY-NOTICES.md.
+6. Dúvidas, autorização para redistribuição e contatos: https://lpsuporteegti.com.br/contato. Não envie evidências ou dados pessoais em canais públicos.
+
+A autoria e a titularidade dos elementos próprios são declaradas pelo responsável pelo projeto, nos limites da legislação aplicável. A autorização é de uso gratuito (freeware), não uma cessão de direitos autorais. O repositório público de distribuição permite visualização e operações previstas nas regras do GitHub. O código-fonte Go de desenvolvimento é mantido separadamente.
